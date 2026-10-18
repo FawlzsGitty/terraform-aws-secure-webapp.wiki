@@ -13,13 +13,13 @@ _**3.**_ Implement & Validate security controls by attacking
 
 _**4.**_ Trace detections
 
-1. Build a hardened, monitored AWS environment with Terraform
+_**1.**_ Build a hardened, monitored AWS environment with Terraform
 
-2. Host a deliberately vulnerable web app (OWASP Juice Shop)
+_**2.**_ Host a deliberately vulnerable web app (OWASP Juice Shop)
 
-3. Implement & Validate security controls by attacking
+_**3.**_ Implement & Validate security controls by attacking
 
-4. Trace detections
+_**4.**_ Trace detections
 
 
 ***
