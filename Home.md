@@ -21,8 +21,14 @@
 
 ### Starting Idea: 
 
-- An Infrastructure-as-Code rebuild of the above architecture + LAMP stack creation: a WordPress web server in a public subnet, MySQL in a private subnet, and an SSH jumpbox. 
+- An Infrastructure-as-Code rebuild
+- LAMP stack creation: a WordPress web server in a public subnet
+- MySQL in a private subnet
+- SSH jumpbox 
 
 ### Pivot: 
 
-- A security-focused design aimed at security engineering roles. Replaced the jumpbox with SSM Session Manager, put an ALB in front of the app, and added a plan for WAF, threat detection, logging and CI security scanning.
+- Security-focused design
+- Replaced the jumpbox with SSM Session Manager
+- Replaced LAMP Stack with an ALB in front of the app
+- Added a plan for WAF, threat detection, logging and CI security scanning
