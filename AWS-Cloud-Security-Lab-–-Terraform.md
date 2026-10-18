@@ -1,0 +1,1 @@
+Objective: Build a hardened, monitored AWS environment with Terraform that hosts a deliberately vulnerable web app (OWASP Juice Shop), then validate the security controls by attacking it and tracing the detections.
