@@ -5,7 +5,7 @@
 [SYS-360 AWS Architecture Final Project](https://github.com/FawlzsGitty/SYS-360-01/wiki/Final-%E2%80%90-Documentation-%E2%80%90-PART-1)
 
 ### Project Objectives: 
-- _**1.**_ Build a hardened, monitored AWS environment with Terraform
+_ _**1.**_ Build a hardened, monitored AWS environment with Terraform
 
 _**2.**_ Step Two: Host a deliberately vulnerable web app (OWASP Juice Shop)
 
