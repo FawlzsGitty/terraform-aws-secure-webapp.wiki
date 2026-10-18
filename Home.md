@@ -1,17 +1,17 @@
 # AWS Cloud Security Lab – Terraform
 
-### Modified Terraform Recreation of Below Final Project Created in SYS-360: 
+### Terraformed Recreation of Below Architecture Created in SYS-360: 
 
 [SYS-360 AWS Architecture Final Project](https://github.com/FawlzsGitty/SYS-360-01/wiki/Final-%E2%80%90-Documentation-%E2%80%90-PART-1)
 
 ### Project Objectives: 
-_**1.**_ Build a hardened, monitored AWS environment with Terraform
+_**1.**_ _Build a hardened, monitored AWS environment with Terraform_
 
-_**2.**_ Step Two: Host a deliberately vulnerable web app (OWASP Juice Shop)
+_**2.**_ _Host a deliberately vulnerable web app (OWASP Juice Shop)_
 
-_**3.**_ Step Three: Implement & Validate security controls by attacking
+_**3.**_ _Implement & Validate security controls by attacking_
 
-_**4.**_ Trace detections
+_**4.**_ _Trace detections_
 
 
 ***
