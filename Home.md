@@ -8,7 +8,7 @@
 
 [SYS-360 AWS Architecture Final Project](https://github.com/FawlzsGitty/SYS-360-01/wiki/Final-%E2%80%90-Documentation-%E2%80%90-PART-1)
 
-[Resources/Documentation:](https://github.com/FawlzsGitty/terraform-aws-secure-webapp/wiki/Documentation-Source)
+[Resources/Documentation](https://github.com/FawlzsGitty/terraform-aws-secure-webapp/wiki/Documentation-Source)
 
 ## Project Objectives: 
 
