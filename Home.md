@@ -8,6 +8,8 @@
 
 [SYS-360 AWS Architecture Final Project](https://github.com/FawlzsGitty/SYS-360-01/wiki/Final-%E2%80%90-Documentation-%E2%80%90-PART-1)
 
+[Resources/Documentation:](https://github.com/FawlzsGitty/terraform-aws-secure-webapp/wiki/Documentation-Source)
+
 ## Project Objectives: 
 
 1. Use Terraform to build a hardened and monitored AWS environment
@@ -35,5 +37,3 @@
 - Replaced the jumpbox with SSM Session Manager
 - Replaced LAMP Stack with an ALB in front of the app
 - Added a plan for WAF, threat detection, logging and CI security scanning
-
-[Resources/Documentation:](https://github.com/FawlzsGitty/terraform-aws-secure-webapp/wiki/Documentation-Source)
