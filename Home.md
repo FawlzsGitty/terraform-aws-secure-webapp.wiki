@@ -38,4 +38,4 @@
 - Replaced LAMP Stack with an ALB in front of the app
 - Added a plan for WAF, threat detection, logging and CI security scanning
 
-[Pivot](Home#pivot)
+[Documentation](Home#Documentation)
