@@ -33,5 +33,10 @@ Architecture
 
 Admin access: AWS SSM Session Manager (no SSH, no jumpbox)`
 
+Starting and Stopping Instances: 
+Stop All Instances: terraform destroy
+Start All Instances: terraform apply
+Check home IP, update terraform.tfvars if necessary 
+
 
 
