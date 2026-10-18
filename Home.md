@@ -14,9 +14,6 @@
 
 4. Trace detections
 
-
-***
-
 ## Project Evolution 
 
 ### Starting Idea: 
