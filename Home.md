@@ -10,9 +10,11 @@
 
 2. Host a deliberately vulnerable web app (OWASP Juice Shop)
 
-3. Implement & Validate security controls by attacking
+3. Attack
 
 4. Trace detections
+
+5. Implement & validate security controls
 
 ## Project Evolution 
 
