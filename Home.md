@@ -2,6 +2,10 @@
 
 ### Terraformed Recreation of Below Architecture Created in SYS-360: 
 
+
+***
+
+
 > [SYS-360 AWS Architecture Final Project](https://github.com/FawlzsGitty/SYS-360-01/wiki/Final-%E2%80%90-Documentation-%E2%80%90-PART-1)
 
 ## Project Objectives: 
