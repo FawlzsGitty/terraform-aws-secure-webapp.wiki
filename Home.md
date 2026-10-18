@@ -1,6 +1,6 @@
 # AWS Cloud Security Lab – Terraform
 
-### Terraformed Recreation of Below Architecture Created in SYS-360: 
+> ### Terraformed Recreation of Below Architecture Created in SYS-360: 
 
 
 ***
