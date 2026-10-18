@@ -6,7 +6,7 @@
 
 ## Project Objectives: 
 
-1. Build a hardened, monitored AWS environment with Terraform
+1. Use Terraform to build a hardened and monitored AWS environment
 
 2. Host a deliberately vulnerable web app (OWASP Juice Shop)
 
