@@ -36,5 +36,4 @@
 - Replaced LAMP Stack with an ALB in front of the app
 - Added a plan for WAF, threat detection, logging and CI security scanning
 
-
-[Resources/Documentation: (https://github.com/FawlzsGitty/terraform-aws-secure-webapp/wiki/Documentation-Source)
+[Resources/Documentation:](https://github.com/FawlzsGitty/terraform-aws-secure-webapp/wiki/Documentation-Source)
